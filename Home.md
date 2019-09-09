@@ -1,4 +1,4 @@
-# What it does it mean to use economic integration at scale?
+# Economic integration at scale?
 
 This project uses the terms agents, to align with longstanding use of the term when discussing economic agents. Some use the term Agent and Actor interchangeably, and some argue there is a significant distinction. The system we are creating is most commonly described as a multi-actor system.
 
