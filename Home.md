@@ -1,25 +1,19 @@
-## Economic integration at scale?
-
-This project uses the terms agents, to align with longstanding use of the term when discussing economic agents. Some use the term Agent and Actor interchangeably, and some argue there is a significant distinction. The system we are creating is most commonly described as a multi-actor system.
-
-The NIST CTS is a multi-actor system able to self-organize to optimize energy distribution.
-
-Actor-Actor systems are characterized as highly scalable and resilient. Actor-based architectures are used to build hyper-scalable applications that are also easy to design, build, and maintain. As Actor Interactions are limited to defined messages, so Actor Architectures can support diversity of participants and technologies—so long as their interactions are limited to those messages. Because interactions are limited to these messages, the simplicity of the programming is preserved. 
-
-The important thing for highly scalable Actor-Actor systems is the mesh. The mesh is how you program, as opposed to the Actors. The mesh IS the program, and the dumber the actor, the better. Emergent behavior comes out of the fractal interactions within the mesh(es). Even Actors can create complex interactions through the mesh, or especially in the interactions between different fractal meshes (consider the interactions between birds and insects).
-
-It is important note that it is not as if the Actors have nothing inside. We may be hiding entire buildings and factories with all their embedded intelligence inside an Actor. It says that the Actor discusses none of that with the market, but instead appears to be a simple entity, sometimes wanting power, sometimes willing to sell power. 
-
-In our everyday market interactions, the market does not expect you to be intelligent, but to buy or to sell. You come in, and buy celery or you don’t, buy a stock or you don’t. You empty the garage onto the driveway and you sell or you don’t. The other actors don’t know your motivations, and frankly would prefer if you are making poor decisions. This is what it means for the actor to be dumb.
-
-The emergent behavior of an economic system is that supply and demand balance. In economic terms, markets solve the knowledge problem, that is they get people what they want even though no central authority knows what they want. Markets work because we all want slightly different things, so we can trade for mutual advantage.
-
-Markets need diversity, because if we all want the same thing at the same time, there is no room for us to trade. Each Transactive Energy Actor in the NIST CTS run the same code, and trades in the same way. The diversity comes from the underlying Actor, the embodiment of the home or the office building. Inside each Actor is a different set of systems, each needing to buy or sell energy to respond to people. Transactive Energy Agent has different motivations even as it approaches the market as yet another dumb agent.
-
-This project is building agents to interact within economic meshes, that is within markets. The Mesh is the Market. 
-
-
-
+# The NIST-Common Transactive Services project.
+Smart energy makes decisions at the edge, where consumers can make choices, choices that can be based on values or economics or whatever the consumer wants. Smart energy accepts new technologies and new algorithms rapidly. Smart energy accepts new energy sources, also on the edge, without insult or complexity.
+Smart Energy is a software problem with a software solution.
+The purpose of the Energy Mashup Lab is to encourage the development of Open Source Software that creates an Open Platform that will:
+1. Accommodate any Energy Generating Device, Energy Control Device, and Energy Consuming Device protocol or inter-networking function interoperate as a Microcell.
+1. Enable the members of any Microcell to coordinate to achieve locally defined objectives.
+1. Enable collections of Microcells to interoperate as a Microgrid able to support smart energy goals whether or not connected to the Electrical Grid.
+1. Support Microgrid communications with the Electrical Grid to support Grid functions while remaining under local control. 
+1. Support easy integration of smart energy device OEMs into Microcells and Microgrids in home and commercial environments.
+The NIST CTX project is a significant step toward this goal. The components are designed to be pre-adapted for real world hardware. The Supervisory Controller is designed as a template for software to wrap a system or microgrid (Actor) to communicate with the Transactive Energy Agent (TEA). An Actor so fitted is ready to participate in Transactive Energy.
+The messages between the SC and the TEA are built on simplified abstractions of the open standards already in use. The OpenADR (Automated Demand Response) communications used today between utilities and hundreds of thousands of buildings is one profile of these specifications. Transactive Energy is the maturation of those Automated Demand Response strategies. The National Institute of Standards and Technology (NIST) has developed the Common Transactive Services (CTS) over years of open conferences and reports. The services and APIs used herein are simplified profile of CTS expressed as JSON.
+## The Architecture
+The detailed architecture is spread all over this repository. The README for each component describes it purpose and how it fits into the overall project.
+A unified view of the Architecture can be found here.
+## The Project
+This is a live view of the project, including its schedule and progress.
 
 
 
