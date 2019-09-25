@@ -11,9 +11,9 @@ The NIST CTX project is a significant step toward this goal. The components are 
 The messages between the SC and the TEA are built on simplified abstractions of the open standards already in use. The OpenADR (Automated Demand Response) communications used today between utilities and hundreds of thousands of buildings is one profile of these specifications. Transactive Energy is the maturation of those Automated Demand Response strategies. The National Institute of Standards and Technology (NIST) has developed the Common Transactive Services (CTS) over years of open conferences and reports. The services and APIs used herein are simplified profile of CTS expressed as JSON.
 ## The Architecture
 The detailed architecture is spread all over this repository. The README for each component describes it purpose and how it fits into the overall project.
-A unified view of the Architecture can be found here.
+A unified view of the Architecture can be found [here](https://github.com/EnergyMashupLab/NIST-CTS-Agents/wiki/Architecture).
 ## The Project
-This is a live view of the project, including its schedule and progress.
+This is a [Live View of the Project](https://github.com/EnergyMashupLab/NIST-CTS-Agents/wiki/Architecture), including its schedule and progress.
 
 
 
