@@ -14,7 +14,7 @@ The messages between the SC and the TEA are built on simplified abstractions of 
 The detailed architecture is spread all over this repository. The README for each component describes it purpose and how it fits into the overall project.
 A unified view of the Architecture can be found [here](https://github.com/EnergyMashupLab/NIST-CTS-Agents/wiki/Architecture).
 ## The Project
-This is a [Live View of the Project](https://github.com/EnergyMashupLab/NIST-CTS-Agents/wiki/Architecture), including its schedule and progress.
+This is a [Live View of the Project](https://github.com/EnergyMashupLab/NIST-CTS-Agents/wiki/Project), including its schedule and progress.
 
 
 
